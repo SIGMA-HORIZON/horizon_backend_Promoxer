@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+proxmoxer
+pydantic-settings
+requests
+urllib3
